@@ -247,7 +247,7 @@ function tick(){
 tick();setInterval(tick,1000);
 
 /* gift counter: the total shows on load; each person is added once, when they first open */
-const COUNTER_URL=''; /* GitHub: paste the Google Apps Script web app URL between the quotes */
+const COUNTER_URL='https://script.google.com/macros/s/AKfycbwn0n57cxF2eYODmLLRRoVZ7Nu156O2BweQWlsI2IPpLzeqvew9hohcp7JqlG6_4vz3/exec'; /* GitHub: paste the Google Apps Script web app URL between the quotes */
 let shown=0;
 function showCount(n){
   $('opened').textContent=n;$('tally').hidden=false;
